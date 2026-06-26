@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+multi_email/__init__.py
+multi_email/sender.py
+multi_email.egg-info/PKG-INFO
+multi_email.egg-info/SOURCES.txt
+multi_email.egg-info/dependency_links.txt
+multi_email.egg-info/requires.txt
+multi_email.egg-info/top_level.txt
